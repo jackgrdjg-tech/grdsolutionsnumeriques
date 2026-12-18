@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GRD Solutions Numériques | Applications web &amp; Sites vitrines — Drôme</title>
   <meta name="description" content="GRD Solutions Numériques par Jean-Jacques GRUNDIG : applications web simples et autonomes pour thérapeutes holistiques, associations et professionnels, et création de sites vitrines minimalistes sans hébergement payant.">
-  <meta name="keywords" content="GRD Solutions Numériques, Jean-Jacques GRUNDIG, applications thérapeutes, Bilan Énergétique, Concours salon, Bons Cadeaux, Carte de visite Wallet, Carnet de recettes, Régie Multiposte Pro, création site vitrine minimaliste, Saint-Gervais-sur-Roubion, Montélimar, Drôme">
+  <meta name="keywords" content="GRD Solutions Numériques, Jean-Jacques GRUNDIG, applications thérapeutes, Bilan Énergétique, Concours salon, Bons Cadeaux, Carte de visite Wallet, Carnet de recettes, création site vitrine minimaliste, Saint-Gervais-sur-Roubion, Montélimar, Drôme">
   <meta name="author" content="Jean-Jacques GRUNDIG">
   <meta name="robots" content="index, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -335,19 +335,31 @@
       background: var(--fond-surface);
       border: 1px solid var(--bordure);
       border-radius: var(--rayon);
-      padding: 26px;
+      padding: 22px;
       box-shadow: var(--ombre-sm);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 20px;
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      overflow: hidden;
     }
 
     .carte-appli:hover {
       transform: translateY(-4px);
       box-shadow: var(--ombre-md);
       border-color: var(--bleu-roi-bordure);
+    }
+
+    .visuel-appli {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 12px;
+      border: 1px solid var(--bordure);
+      margin-bottom: 16px;
+      background: var(--fond-alt);
     }
 
     .carte-badges {
@@ -455,7 +467,7 @@
 
     /* Bloc Site vitrine */
     .carte-vitrine-unique {
-      max-width: 820px;
+      max-width: 920px;
       margin: 0 auto;
       background: var(--fond-surface);
       border: 2px solid var(--bleu-roi-bordure);
@@ -463,9 +475,19 @@
       padding: 36px;
       box-shadow: var(--ombre-md);
       display: grid;
-      grid-template-columns: 1.4fr 0.8fr;
+      grid-template-columns: 1.25fr 0.85fr;
       gap: 32px;
       align-items: center;
+    }
+
+    .visuel-vitrine {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 12px;
+      border: 1px solid var(--bordure);
+      margin-bottom: 14px;
     }
 
     .liste-avantages {
@@ -570,6 +592,13 @@
       border-color: var(--bleu-roi);
     }
 
+    .etat-formulaire {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--vert-accent);
+      min-height: 1.2em;
+    }
+
     .liste-coordonnees {
       list-style: none;
       display: grid;
@@ -654,6 +683,15 @@
       gap: 12px;
       font-size: 0.84rem;
       color: #94a3b8;
+    }
+
+    .lien-mentions {
+      background: none;
+      border: none;
+      color: inherit;
+      font: inherit;
+      text-decoration: underline;
+      cursor: pointer;
     }
 
     /* Modale */
@@ -787,6 +825,7 @@
           <!-- Concours -->
           <article class="carte-appli">
             <div>
+              <img src="./appli jeu concour.jpg" alt="Affiche de l'application Jeu Concours GRD Solutions Numériques" class="visuel-appli">
               <div class="carte-badges">
                 <span class="badge badge-categorie">Salons &amp; Contacts</span>
                 <span class="badge badge-essai">Code d'essai disponible</span>
@@ -813,6 +852,7 @@
           <!-- Bons Cadeaux -->
           <article class="carte-appli">
             <div>
+              <img src="./appli bon cadeaux.jpg" alt="Affiche de l'application Bons Cadeaux GRD Solutions Numériques" class="visuel-appli">
               <div class="carte-badges">
                 <span class="badge badge-categorie">Émission &amp; Suivi</span>
                 <span class="badge badge-essai">Code d'essai disponible</span>
@@ -839,6 +879,7 @@
           <!-- Bilan Énergétique -->
           <article class="carte-appli">
             <div>
+              <img src="./appli bilan energetique.jpg" alt="Affiche de l'application Bilan Énergétique GRD Solutions Numériques" class="visuel-appli">
               <div class="carte-badges">
                 <span class="badge badge-categorie">Lectures &amp; Suivi</span>
                 <span class="badge badge-essai">Code d'essai disponible</span>
@@ -872,13 +913,14 @@
           <span class="surtitre-section">Utilitaires &amp; Création</span>
           <h2>Autres applications pratiques</h2>
           <div class="separateur-section"></div>
-          <p>Outils grand public, création de cartes de visite numériques et régie de spectacle autonomes.</p>
+          <p>Outils grand public et création de cartes de visite numériques autonomes.</p>
         </div>
 
         <div class="grille-applis">
           <!-- Cartes de Visite Wallet -->
           <article class="carte-appli">
             <div>
+              <img src="./caf9c5c0-7b4f-40bd-a255-2aafdc277fce.jpg" alt="Affiche de l'application Carte de Visite Virtuelle GRD Solutions Numériques" class="visuel-appli">
               <div class="carte-badges">
                 <span class="badge badge-categorie">Réseautage &amp; Pro</span>
                 <span class="badge badge-gratuit">Gratuit · Sans mot de passe</span>
@@ -905,6 +947,7 @@
           <!-- Mon Carnet de Recettes -->
           <article class="carte-appli">
             <div>
+              <img src="./appli mon carnet de recettes.jpg" alt="Affiche de l'application Mon Carnet de Recettes GRD Solutions Numériques" class="visuel-appli">
               <div class="carte-badges">
                 <span class="badge badge-categorie">Quotidien &amp; Cuisine</span>
                 <span class="badge badge-gratuit">Stockage local</span>
@@ -926,32 +969,6 @@
               </div>
             </div>
           </article>
-
-          <!-- Régie Multiposte Pro -->
-          <article class="carte-appli">
-            <div>
-              <div class="carte-badges">
-                <span class="badge badge-categorie">Scène &amp; Événements</span>
-                <span class="badge badge-essai">Sur devis / essai</span>
-              </div>
-              <h3>Régie Multiposte Pro</h3>
-              <div class="sous-titre-appli">Conduite de spectacle par tableaux, étapes et audio</div>
-              <p class="description-appli">
-                Organisez vos spectacles par tableaux et étapes, intégrez votre banque audio MP3 dans la sauvegarde .spectacle, gérez votre équipe, basculez entre thème jour/nuit et connectez les smartphones via QR code / IP locale.
-              </p>
-            </div>
-            <div class="pied-carte-appli">
-              <div class="ligne-tarif">
-                <span class="libelle-tarif">Tarif</span>
-                <span class="valeur-tarif">Sur devis</span>
-              </div>
-              <p class="note-tarif">Adaptation possible selon les besoins de votre troupe ou événement.</p>
-              <div class="groupe-boutons">
-                <a href="#contact" class="btn-principal" onclick="preselectionnerObjet('devis', 'Régie Multiposte Pro')">Demander un devis</a>
-                <a href="#contact" class="btn-secondaire" onclick="preselectionnerObjet('essai', 'Régie Multiposte Pro')">Demander un code d'essai par message</a>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -968,6 +985,7 @@
 
         <div class="carte-vitrine-unique">
           <div>
+            <img src="./watermarked_img_8633012088308478659.jpg" alt="Aperçu de la prestation Création de site vitrine minimaliste GRD Solutions Numériques" class="visuel-vitrine">
             <h3>Site vitrine sur mesure</h3>
             <p style="color: var(--texte-secondaire); margin-top: 8px;">
               Une page claire, rapide et adaptée aux téléphones pour présenter vos prestations, votre parcours, vos coordonnées et faciliter la prise de contact.
@@ -1000,28 +1018,33 @@
         </div>
 
         <div class="grille-contact">
-          <form class="formulaire-contact" name="contact-grd" method="POST" data-netlify="true" action="mailto:grdjack@yahoo.fr">
-            <input type="hidden" name="form-name" value="contact-grd">
+          <form class="formulaire-contact" id="formulaireContact" name="contact-grd" method="POST">
             <div class="ligne-formulaire-double">
               <div class="champ-formulaire">
                 <label for="champNom">Votre nom</label>
                 <input type="text" id="champNom" name="name" required placeholder="Prénom et nom">
               </div>
               <div class="champ-formulaire">
-                <label for="champTelephone">Téléphone</label>
-                <input type="tel" id="champTelephone" name="phone" placeholder="06 .. .. .. ..">
+                <label for="champEmail">Adresse e-mail</label>
+                <input type="email" id="champEmail" name="email" required placeholder="nom@exemple.fr">
               </div>
             </div>
 
-            <div class="champ-formulaire">
-              <label for="listeObjet">Objet de votre demande</label>
-              <select id="listeObjet" name="subject">
-                <option value="Demande de renseignement général">Renseignement général</option>
-                <option value="Demande de code d'essai pour une application">Demande de code d'essai pour une application</option>
-                <option value="Demande de devis">Demande de devis</option>
-                <option value="Création de site vitrine">Création de site vitrine</option>
-                <option value="Information sur une application">Information sur une application</option>
-              </select>
+            <div class="ligne-formulaire-double">
+              <div class="champ-formulaire">
+                <label for="champTelephone">Téléphone</label>
+                <input type="tel" id="champTelephone" name="phone" placeholder="06 .. .. .. ..">
+              </div>
+              <div class="champ-formulaire">
+                <label for="listeObjet">Objet de votre demande</label>
+                <select id="listeObjet" name="subject">
+                  <option value="Demande de renseignement général">Renseignement général</option>
+                  <option value="Demande de code d'essai pour une application">Demande de code d'essai pour une application</option>
+                  <option value="Demande de devis">Demande de devis</option>
+                  <option value="Création de site vitrine">Création de site vitrine</option>
+                  <option value="Information sur une application">Information sur une application</option>
+                </select>
+              </div>
             </div>
 
             <div class="champ-formulaire">
@@ -1032,6 +1055,7 @@
             <button type="submit" class="btn-principal" style="align-self: flex-start; padding: 12px 28px;">
               Envoyer ma demande
             </button>
+            <p class="etat-formulaire" id="etatFormulaire" role="status" aria-live="polite"></p>
           </form>
 
           <div>
@@ -1084,7 +1108,7 @@
       </div>
       <div class="pied-bas">
         <span>© 2026 GRD Solutions Numériques — Jean-Jacques GRUNDIG</span>
-        <a href="javascript:void(0)" onclick="document.getElementById('modaleMentions').showModal()" style="text-decoration: underline;">Mentions légales</a>
+        <button type="button" class="lien-mentions" onclick="document.getElementById('modaleMentions').showModal()">Mentions légales</button>
       </div>
     </div>
   </footer>
@@ -1112,6 +1136,10 @@
     const listeObjet = document.getElementById("listeObjet");
     const zoneMessage = document.getElementById("zoneMessage");
     const champNom = document.getElementById("champNom");
+    const champEmail = document.getElementById("champEmail");
+    const champTelephone = document.getElementById("champTelephone");
+    const formulaireContact = document.getElementById("formulaireContact");
+    const etatFormulaire = document.getElementById("etatFormulaire");
 
     if (boutonMenu && navigation) {
       boutonMenu.addEventListener("click", () => {
@@ -1130,6 +1158,9 @@
       }
       if (zoneMessage) {
         zoneMessage.value = "";
+      }
+      if (etatFormulaire) {
+        etatFormulaire.textContent = "";
       }
     }
 
@@ -1150,9 +1181,44 @@
         zoneMessage.value = "Bonjour, j'aimerais avoir plus d'informations concernant l'application « " + nomOffre + " ».";
       }
 
+      if (etatFormulaire) {
+        etatFormulaire.textContent = "";
+      }
+
       setTimeout(() => {
         if (champNom) champNom.focus();
       }, 400);
+    }
+
+    // Sur Vercel (site statique), ouvre le client mail pré-rempli en attendant un endpoint API/Apps Script
+    if (formulaireContact) {
+      formulaireContact.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const nom = champNom ? champNom.value.trim() : "";
+        const email = champEmail ? champEmail.value.trim() : "";
+        const tel = champTelephone ? champTelephone.value.trim() : "";
+        const objet = listeObjet ? listeObjet.value : "Contact";
+        const message = zoneMessage ? zoneMessage.value.trim() : "";
+
+        const corps = [
+          "Nom : " + nom,
+          "E-mail : " + email,
+          "Téléphone : " + (tel || "Non renseigné"),
+          "",
+          message
+        ].join("\n");
+
+        const mailtoUrl =
+          "mailto:grdjack@yahoo.fr?subject=" +
+          encodeURIComponent("[GRD Solutions Numériques] " + objet) +
+          "&body=" +
+          encodeURIComponent(corps);
+
+        if (etatFormulaire) {
+          etatFormulaire.textContent = "Ouverture de votre messagerie avec le message pré-rempli…";
+        }
+        window.location.href = mailtoUrl;
+      });
     }
   </script>
 </body>

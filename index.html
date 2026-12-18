@@ -59,27 +59,28 @@
   </script>
 
   <style>
-    /* Variables & Palette harmonisée avec le logo GRD Solutions Numériques */
+    /* Palette principale : bleu marine/nuit, bleu roi et vert (aucun jaune, ambre ou orange) */
     :root {
-      --primary: #0f3d73;
-      --primary-hover: #0b2d56;
-      --primary-light: #e8f0f9;
-      --primary-border: #bfd4ec;
+      --primary: #1e3a8a;
+      --primary-dark: #0f172a;
+      --primary-hover: #172554;
+      --primary-light: #eff6ff;
+      --primary-border: #bfdbfe;
 
-      --green: #16a34a;
-      --green-light: #dcfce7;
-      --green-dark: #15803d;
-
-      /* Bleu roi élégant (remplace totalement le jaune/ambre/orange) */
       --royal: #1d4ed8;
-      --royal-hover: #1e40af;
       --royal-soft: #2563eb;
+      --royal-hover: #1e40af;
       --royal-light: #eff6ff;
       --royal-border: #bfdbfe;
 
-      --bg-page: #f6f8fb;
+      --green: #059669;
+      --green-soft: #10b981;
+      --green-light: #ecfdf5;
+      --green-border: #a7f3d0;
+
+      --bg-page: #f8fafc;
       --bg-surface: #ffffff;
-      --bg-alt: #eef2f7;
+      --bg-alt: #f1f5f9;
 
       --text-main: #0f172a;
       --text-muted: #475569;
@@ -87,8 +88,8 @@
       --border-color: #e2e8f0;
 
       --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --shadow-sm: 0 4px 12px rgba(15, 61, 115, 0.05);
-      --shadow-md: 0 12px 28px rgba(15, 61, 115, 0.09);
+      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.09);
       --radius: 14px;
       --radius-lg: 18px;
     }
@@ -171,7 +172,7 @@
     .brand-title {
       font-size: 1.15rem;
       font-weight: 800;
-      color: var(--primary);
+      color: var(--primary-dark);
       line-height: 1.15;
       letter-spacing: -0.01em;
     }
@@ -197,7 +198,7 @@
     }
 
     .nav-links a:hover {
-      color: var(--primary);
+      color: var(--royal);
     }
 
     .mobile-menu-btn {
@@ -207,7 +208,7 @@
       border-radius: 8px;
       padding: 8px 12px;
       font-size: 1.1rem;
-      color: var(--primary);
+      color: var(--primary-dark);
       cursor: pointer;
     }
 
@@ -217,7 +218,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 10px 20px;
+      padding: 10px 22px;
       border-radius: 50px;
       background: var(--primary);
       color: #ffffff !important;
@@ -231,7 +232,7 @@
     .btn-cta:hover {
       background: var(--primary-hover);
       transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(15, 61, 115, 0.22);
+      box-shadow: 0 6px 16px rgba(30, 58, 138, 0.22);
     }
 
     .btn-outline {
@@ -241,7 +242,7 @@
       gap: 8px;
       padding: 9px 18px;
       border-radius: 50px;
-      background: transparent;
+      background: #ffffff;
       border: 1.5px solid var(--primary);
       color: var(--primary) !important;
       font-weight: 600;
@@ -260,13 +261,13 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 9px 18px;
+      padding: 9px 16px;
       border-radius: 50px;
       background: var(--royal-light);
       border: 1.5px solid var(--royal-border);
       color: var(--royal) !important;
       font-weight: 700;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -295,20 +296,20 @@
     }
 
     .btn-green:hover {
-      background: var(--green-dark);
+      background: #047857;
       transform: translateY(-1px);
     }
 
     /* ================= HERO ================= */
     .hero {
-      padding: 64px 0 72px;
+      padding: 68px 0 76px;
       text-align: center;
       background: linear-gradient(180deg, #ffffff 0%, var(--bg-page) 100%);
       border-bottom: 1px solid var(--border-color);
     }
 
     .hero-content {
-      max-width: 920px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
@@ -331,7 +332,7 @@
       text-transform: uppercase;
       font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
       color: var(--primary);
       background: var(--primary-light);
       border: 1px solid var(--primary-border);
@@ -344,70 +345,44 @@
       font-size: clamp(2rem, 4.2vw, 3.1rem);
       font-weight: 800;
       line-height: 1.18;
-      color: var(--text-main);
+      color: var(--primary-dark);
       margin-bottom: 18px;
       letter-spacing: -0.02em;
     }
 
     .hero h1 span {
-      color: var(--primary);
+      color: var(--royal);
     }
 
     .hero-divider {
-      width: 68px;
+      width: 72px;
       height: 4px;
       border-radius: 4px;
-      background: linear-gradient(90deg, var(--primary) 0%, var(--royal-soft) 50%, var(--green) 100%);
+      background: linear-gradient(90deg, var(--primary-dark) 0%, var(--royal-soft) 55%, var(--green-soft) 100%);
       margin: 0 auto 22px;
     }
 
     .hero p {
       font-size: 1.1rem;
       color: var(--text-muted);
-      margin-bottom: 34px;
+      margin-bottom: 30px;
       max-width: 720px;
       margin-left: auto;
       margin-right: auto;
     }
 
-    /* 3 Zones d'ancres rapides */
-    .hero-anchor-zones {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-bottom: 32px;
-    }
-
-    .hero-anchor-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 20px 16px;
-      box-shadow: var(--shadow-sm);
+    .hero-actions {
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
     }
 
-    .hero-anchor-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--primary-border);
-      box-shadow: var(--shadow-md);
-    }
-
-    .anchor-card-title {
+    .hero-actions .btn-cta,
+    .hero-actions .btn-outline {
+      padding: 12px 26px;
       font-size: 0.96rem;
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    .anchor-card-desc {
-      font-size: 0.84rem;
-      color: var(--text-light);
-      line-height: 1.4;
-      margin-bottom: 4px;
     }
 
     .hero-badges {
@@ -438,7 +413,7 @@
       height: 20px;
       border-radius: 50%;
       background: var(--green-light);
-      color: var(--green-dark);
+      color: var(--green);
       font-size: 0.72rem;
       font-weight: 800;
     }
@@ -471,17 +446,13 @@
     }
 
     .section-eyebrow.green {
-      color: var(--green-dark);
-    }
-
-    .section-eyebrow.blue {
-      color: var(--primary);
+      color: var(--green);
     }
 
     .section-header h2 {
       font-size: clamp(1.75rem, 3vw, 2.35rem);
       font-weight: 800;
-      color: var(--text-main);
+      color: var(--primary-dark);
       margin-bottom: 14px;
       line-height: 1.2;
       letter-spacing: -0.015em;
@@ -491,7 +462,7 @@
       width: 52px;
       height: 3px;
       border-radius: 3px;
-      background: var(--primary);
+      background: var(--royal);
       margin: 0 auto 16px;
     }
 
@@ -529,7 +500,7 @@
     .app-card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow-md);
-      border-color: var(--primary-border);
+      border-color: var(--royal-border);
     }
 
     .card-top {
@@ -556,7 +527,8 @@
 
     .app-icon-box.green {
       background: var(--green-light);
-      color: var(--green-dark);
+      color: var(--green);
+      border: 1px solid var(--green-border);
     }
 
     .app-icon-box.royal {
@@ -569,7 +541,7 @@
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 5px;
+      gap: 6px;
     }
 
     .badge {
@@ -584,15 +556,15 @@
     }
 
     .badge-blue {
-      background: var(--primary-light);
+      background: #f1f5f9;
       color: var(--primary);
-      border: 1px solid var(--primary-border);
+      border: 1px solid var(--border-color);
     }
 
     .badge-green {
       background: var(--green-light);
-      color: var(--green-dark);
-      border: 1px solid #86efac;
+      color: var(--green);
+      border: 1px solid var(--green-border);
     }
 
     .badge-royal {
@@ -601,12 +573,15 @@
       border: 1px solid var(--royal-border);
     }
 
-    a.badge-royal {
+    a.badge-royal,
+    button.badge-royal {
       cursor: pointer;
+      font-family: inherit;
       transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
     }
 
-    a.badge-royal:hover {
+    a.badge-royal:hover,
+    button.badge-royal:hover {
       background: #dbeafe;
       border-color: var(--royal-soft);
       color: var(--royal-hover);
@@ -616,7 +591,7 @@
     .app-title {
       font-size: 1.32rem;
       font-weight: 800;
-      color: var(--text-main);
+      color: var(--primary-dark);
       margin-bottom: 4px;
       line-height: 1.25;
     }
@@ -624,7 +599,7 @@
     .app-subtitle {
       font-size: 0.86rem;
       font-weight: 600;
-      color: var(--primary);
+      color: var(--royal);
       margin-bottom: 12px;
     }
 
@@ -654,9 +629,9 @@
 
     .app-features li::before {
       content: "•";
-      color: var(--green);
+      color: var(--green-soft);
       font-weight: 900;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       line-height: 1;
     }
 
@@ -682,13 +657,17 @@
     }
 
     .price-value {
-      font-size: 1.4rem;
+      font-size: 1.38rem;
       font-weight: 800;
-      color: var(--primary);
+      color: var(--primary-dark);
     }
 
     .price-value.green {
-      color: var(--green-dark);
+      color: var(--green);
+    }
+
+    .price-value.royal {
+      color: var(--royal);
     }
 
     .price-note {
@@ -699,20 +678,26 @@
 
     .card-actions {
       display: flex;
+      flex-direction: column;
       gap: 8px;
-      flex-wrap: wrap;
       margin-top: 4px;
     }
 
-    .card-actions a,
-    .card-actions button {
+    .card-actions-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-actions-row a,
+    .card-actions-row button {
       flex: 1;
       min-width: 120px;
     }
 
     /* ================= SITE VITRINE FEATURE ================= */
     .showcase-wrap {
-      max-width: 880px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
@@ -723,7 +708,7 @@
       padding: 36px;
       box-shadow: var(--shadow-md);
       display: grid;
-      grid-template-columns: 1.4fr 0.8fr;
+      grid-template-columns: 1.4fr 0.85fr;
       gap: 32px;
       align-items: center;
     }
@@ -754,7 +739,7 @@
       height: 20px;
       border-radius: 50%;
       background: var(--green-light);
-      color: var(--green-dark);
+      color: var(--green);
       font-size: 0.72rem;
       font-weight: 800;
       flex-shrink: 0;
@@ -791,7 +776,7 @@
       font-weight: 800;
       margin-bottom: 16px;
       line-height: 1.25;
-      color: var(--text-main);
+      color: var(--primary-dark);
     }
 
     .about-text p {
@@ -825,7 +810,7 @@
       height: 24px;
       border-radius: 50%;
       background: var(--green-light);
-      color: var(--green-dark);
+      color: var(--green);
       font-size: 0.8rem;
       font-weight: 800;
       flex-shrink: 0;
@@ -857,73 +842,13 @@
     .stat-title {
       font-size: 1.05rem;
       font-weight: 800;
-      color: var(--text-main);
+      color: var(--primary-dark);
       margin-bottom: 2px;
     }
 
     .stat-desc {
       font-size: 0.86rem;
       color: var(--text-muted);
-    }
-
-    /* ================= FAQ ================= */
-    .faq-list {
-      max-width: 820px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    details.faq-item {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius);
-      padding: 18px 22px;
-      box-shadow: var(--shadow-sm);
-      transition: border-color 0.2s;
-    }
-
-    details.faq-item[open] {
-      border-color: var(--primary-border);
-    }
-
-    details.faq-item summary {
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--text-main);
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    details.faq-item summary::-webkit-details-marker {
-      display: none;
-    }
-
-    details.faq-item summary::after {
-      content: "+";
-      font-size: 1.4rem;
-      font-weight: 600;
-      color: var(--primary);
-      line-height: 1;
-      transition: transform 0.2s;
-    }
-
-    details.faq-item[open] summary::after {
-      content: "−";
-    }
-
-    details.faq-item p {
-      margin-top: 12px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border-color);
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      line-height: 1.6;
     }
 
     /* ================= CONTACT ================= */
@@ -966,9 +891,9 @@
 
     .form-control:focus {
       outline: none;
-      border-color: var(--primary);
+      border-color: var(--royal);
       background: #ffffff;
-      box-shadow: 0 0 0 3px rgba(15, 61, 115, 0.12);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
 
     .contact-details-list {
@@ -987,11 +912,11 @@
     }
 
     .contact-details-list strong {
-      color: var(--text-main);
+      color: var(--primary-dark);
     }
 
     .contact-details-list a {
-      color: var(--primary);
+      color: var(--royal);
       font-weight: 700;
     }
 
@@ -1008,10 +933,10 @@
 
     /* ================= FOOTER ================= */
     footer {
-      background: #0b192c;
+      background: var(--primary-dark);
       color: #cbd5e1;
       padding: 54px 0 28px;
-      border-top: 1px solid #1e3a5f;
+      border-top: 1px solid #1e293b;
     }
 
     .footer-inner {
@@ -1025,8 +950,8 @@
     /* Cartouche blanc arrondi pour préserver les couleurs originales du logo */
     .footer-logo-badge {
       background: #ffffff;
-      padding: 8px 14px;
-      border-radius: 10px;
+      padding: 8px 16px;
+      border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -1066,7 +991,7 @@
 
     .footer-bottom {
       width: 100%;
-      border-top: 1px solid #1e3a5f;
+      border-top: 1px solid #1e293b;
       margin-top: 18px;
       padding-top: 20px;
       display: flex;
@@ -1093,7 +1018,7 @@
     }
 
     dialog#legal-modal::backdrop {
-      background: rgba(11, 25, 44, 0.65);
+      background: rgba(15, 23, 42, 0.65);
       backdrop-filter: blur(4px);
     }
 
@@ -1138,10 +1063,6 @@
         justify-content: center;
       }
 
-      .hero-anchor-zones {
-        grid-template-columns: 1fr;
-      }
-
       .apps-grid,
       .apps-grid.cols-2 {
         grid-template-columns: 1fr;
@@ -1166,7 +1087,7 @@
 </head>
 <body id="haut">
 
-  <!-- HEADER STICKY -->
+  <!-- 1. HEADER STICKY -->
   <header>
     <div class="container header-inner">
       <a href="#haut" class="logo-link">
@@ -1184,61 +1105,45 @@
         <a href="#autres-applis">Autres applis</a>
         <a href="#sites-vitrines">Sites vitrines</a>
         <a href="#a-propos">À propos</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn-cta">Contact</a>
+        <a href="#contact" class="btn-cta" onclick="reinitialiserFormulaire()">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- 2. SECTION HÉROS -->
     <section class="hero">
       <div class="container hero-content">
-        <img src="./Logo GRD Solutions Numeriques.jpg" alt="GRD Solutions Numériques — Le numérique accessible à tous" class="hero-emblem">
+        <img src="./Logo GRD Solutions Numeriques.jpg" alt="GRD Solutions Numériques" class="hero-emblem">
         <div>
-          <span class="hero-badge-top">Saint-Gervais-sur-Roubion · Drôme-Ardèche &amp; À distance</span>
+          <span class="hero-badge-top">GRD Solutions Numériques — Le numérique accessible à tous.</span>
         </div>
-        <h1>Des outils web simples, <span>pratiques et accessibles</span> à tous</h1>
+        <h1>Des solutions numériques <span>simples, fiables et accessibles</span></h1>
         <div class="hero-divider"></div>
-        <p>Applications métier dédiées aux thérapeutes holistiques, utilitaires autonomes pour le quotidien ou la scène, et création de sites vitrines minimalistes sans frais d'hébergement superflus.</p>
+        <p>Applications métier pour thérapeutes holistiques, outils web autonomes et création de sites vitrines minimalistes, pensés pour être concrets et faciles à prendre en main.</p>
 
-        <div class="hero-anchor-zones">
-          <a href="#therapeutes" class="hero-anchor-card">
-            <span class="anchor-card-title">Thérapeutes holistiques</span>
-            <span class="anchor-card-desc">Concours QR code, Bons Cadeaux &amp; Bilan Énergétique PDF</span>
-            <span class="btn-outline" style="width:100%;">Voir les applis →</span>
-          </a>
-
-          <a href="#autres-applis" class="hero-anchor-card">
-            <span class="anchor-card-title">Autres applications</span>
-            <span class="anchor-card-desc">Outils gratuits sans mot de passe &amp; solutions en essai temporaire</span>
-            <span class="btn-outline" style="width:100%;">Explorer →</span>
-          </a>
-
-          <a href="#sites-vitrines" class="hero-anchor-card">
-            <span class="anchor-card-title">Sites vitrines</span>
-            <span class="anchor-card-desc">Présence en ligne claire, légère et sans hébergement payant</span>
-            <span class="btn-cta" style="width:100%;">Découvrir l'offre →</span>
-          </a>
+        <div class="hero-actions">
+          <a href="#therapeutes" class="btn-cta">Découvrir le catalogue</a>
+          <a href="#contact" class="btn-outline" onclick="reinitialiserFormulaire()">Prendre contact</a>
         </div>
 
         <ul class="hero-badges">
           <li>Zéro usine à gaz</li>
           <li>Accès gratuit ou essai sur demande</li>
           <li>Sans hébergement payant pour les sites vitrines</li>
-          <li>Interlocuteur direct &amp; réactif</li>
+          <li>Interlocuteur direct dans la Drôme</li>
         </ul>
       </div>
     </section>
 
-    <!-- SECTION #therapeutes -->
+    <!-- 3. SECTION #therapeutes -->
     <section id="therapeutes">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow blue">Activité 1 · Bien-être &amp; Accompagnement</span>
+          <span class="section-eyebrow">Activité 1 · Bien-être &amp; Accompagnement</span>
           <h2>Applications pour thérapeutes holistiques</h2>
           <div class="section-divider"></div>
-          <p>Des outils numériques conçus pour le terrain : animer vos salons bien-être, remettre des bilans professionnels à vos clients et suivre vos bons cadeaux en toute simplicité.</p>
+          <p>Des outils pratiques conçus pour vos salons et votre cabinet : animer vos stands, remettre des bilans professionnels et suivre vos bons cadeaux en toute simplicité.</p>
         </div>
 
         <div class="apps-grid">
@@ -1248,19 +1153,19 @@
               <div class="card-top">
                 <div class="app-icon-box">🎁</div>
                 <div class="status-badges">
-                  <span class="badge badge-blue">Abonnement 49 €/an*</span>
-                  <a href="#contact" class="badge badge-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Concours')">Demander un code d'essai par message →</a>
+                  <span class="badge badge-blue">49 € / an*</span>
+                  <button type="button" class="badge badge-royal" onclick="preselectionnerObjet('essai', 'Concours')">Demander un code d'essai par message</button>
                 </div>
               </div>
               <h3 class="app-title">Concours</h3>
               <div class="app-subtitle">Collecte de contacts et tirage au sort sur salon</div>
               <p class="app-description">
-                Jeu concours par QR code pour salons et événements, affiche A4 prête à imprimer, jusqu'à 3 questions, tirage au sort et transfert automatique des contacts vers votre liste.
+                Jeu concours par QR code pour salons, affiche A4 prête à imprimer, jusqu'à 3 questions, tirage au sort et transfert automatique des contacts.
               </p>
               <ul class="app-features">
                 <li>Affiche A4 générée avec QR code</li>
                 <li>Jusqu'à 3 questions personnalisables</li>
-                <li>Tirage au sort &amp; export des contacts</li>
+                <li>Tirage au sort &amp; transfert automatique</li>
               </ul>
             </div>
 
@@ -1269,10 +1174,10 @@
                 <span class="price-label">Tarif annuel</span>
                 <span class="price-value">49 € / an*</span>
               </div>
-              <p class="price-note">* Une réduction peut être appliquée si vous possédez un code promo. Code d'essai temporaire disponible sur simple message.</p>
+              <p class="price-note">* TVA non applicable, art. 293 B du CGI. Réduction possible avec un code promo.</p>
               <div class="card-actions">
                 <a href="https://concours.lumiere-et-guerison.fr" target="_blank" rel="noopener" class="btn-cta">Voir l'application</a>
-                <a href="#contact" class="btn-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Concours')">Demander un code d'essai par message</a>
+                <button type="button" class="btn-outline" onclick="preselectionnerObjet('info', 'Concours')">Demander un devis / info</button>
               </div>
             </div>
           </article>
@@ -1283,19 +1188,19 @@
               <div class="card-top">
                 <div class="app-icon-box">🎟️</div>
                 <div class="status-badges">
-                  <span class="badge badge-blue">Abonnement 49 €/an*</span>
-                  <a href="#contact" class="badge badge-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Bons Cadeaux')">Demander un code d'essai par message →</a>
+                  <span class="badge badge-blue">49 € / an*</span>
+                  <button type="button" class="badge badge-royal" onclick="preselectionnerObjet('essai', 'Bons Cadeaux')">Demander un code d'essai par message</button>
                 </div>
               </div>
               <h3 class="app-title">Bons Cadeaux</h3>
               <div class="app-subtitle">Émission, suivi et impression PDF sur salon</div>
               <p class="app-description">
-                Émission, suivi et impression PDF de bons cadeaux avec code unique, suivi des bons utilisés ou expirés et affiche A4 présentant vos offres.
+                Émission de bons cadeaux avec code unique, aperçu PDF imprimable, suivi des bons utilisés ou expirés et affiche A4 de vos offres.
               </p>
               <ul class="app-features">
                 <li>Code unique généré par bon cadeau</li>
                 <li>Aperçu PDF imprimable propre</li>
-                <li>Suivi des statuts (actif, utilisé, expiré)</li>
+                <li>Suivi des statuts &amp; affiche A4</li>
               </ul>
             </div>
 
@@ -1304,10 +1209,10 @@
                 <span class="price-label">Tarif annuel</span>
                 <span class="price-value">49 € / an*</span>
               </div>
-              <p class="price-note">* Une réduction peut être appliquée si vous possédez un code promo. Code d'essai temporaire disponible sur simple message.</p>
+              <p class="price-note">* TVA non applicable, art. 293 B du CGI. Réduction possible avec un code promo.</p>
               <div class="card-actions">
                 <a href="https://bons-cadeaux.lumiere-et-guerison.fr" target="_blank" rel="noopener" class="btn-cta">Voir l'application</a>
-                <a href="#contact" class="btn-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Bons Cadeaux')">Demander un code d'essai par message</a>
+                <button type="button" class="btn-outline" onclick="preselectionnerObjet('info', 'Bons Cadeaux')">Demander un devis / info</button>
               </div>
             </div>
           </article>
@@ -1318,18 +1223,18 @@
               <div class="card-top">
                 <div class="app-icon-box">✨</div>
                 <div class="status-badges">
-                  <span class="badge badge-blue">Abonnement 49 €/an*</span>
-                  <a href="#contact" class="badge badge-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Bilan Énergétique')">Demander un code d'essai par message →</a>
+                  <span class="badge badge-blue">49 € / an*</span>
+                  <button type="button" class="badge badge-royal" onclick="preselectionnerObjet('essai', 'Bilan Énergétique')">Demander un code d'essai par message</button>
                 </div>
               </div>
               <h3 class="app-title">Bilan Énergétique</h3>
               <div class="app-subtitle">Lecture des 7 chakras, rapport PDF &amp; QR code visiteur</div>
               <p class="app-description">
-                Lecture des 7 chakras en cabinet ou sur salon, rapport de 3 pages imprimable ou exportable en PDF, QR code visiteur et synchronisation Google Sheets.
+                Lecture des 7 chakras en cabinet ou sur salon, rapport de 3 pages en PDF, QR code visiteur et synchronisation Google Sheets.
               </p>
               <ul class="app-features">
                 <li>Lecture instantanée ou avant / après soin</li>
-                <li>Rapport visuel 3 pages (PDF / impression)</li>
+                <li>Rapport visuel 3 pages (PDF)</li>
                 <li>QR code visiteur &amp; Google Sheets</li>
               </ul>
             </div>
@@ -1339,10 +1244,10 @@
                 <span class="price-label">Tarif annuel</span>
                 <span class="price-value">49 € / an*</span>
               </div>
-              <p class="price-note">* Une réduction peut être appliquée si vous possédez un code promo. Code d'essai temporaire disponible sur simple message.</p>
+              <p class="price-note">* TVA non applicable, art. 293 B du CGI. Réduction possible avec un code promo.</p>
               <div class="card-actions">
                 <a href="https://bilan-energetique.lumiere-et-guerison.fr" target="_blank" rel="noopener" class="btn-cta">Voir l'application</a>
-                <a href="#contact" class="btn-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Bilan Énergétique')">Demander un code d'essai par message</a>
+                <button type="button" class="btn-outline" onclick="preselectionnerObjet('info', 'Bilan Énergétique')">Demander un devis / info</button>
               </div>
             </div>
           </article>
@@ -1350,14 +1255,14 @@
       </div>
     </section>
 
-    <!-- SECTION #autres-applis -->
+    <!-- 4. SECTION #autres-applis -->
     <section id="autres-applis" class="bg-alt">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow green">Activité 2 · Utilitaires, Création &amp; Événementiel</span>
+          <span class="section-eyebrow green">Activité 2 · Utilitaires &amp; Création</span>
           <h2>Autres applications &amp; utilitaires</h2>
           <div class="section-divider"></div>
-          <p>Des applications autonomes et accessibles : certaines sont en accès totalement gratuit sans mot de passe, d'autres sont testables via un code d'essai temporaire.</p>
+          <p>Des outils web autonomes accessibles à tous : en accès gratuit sans mot de passe ou sur demande de code d'essai temporaire.</p>
         </div>
 
         <div class="apps-grid cols-2">
@@ -1367,18 +1272,18 @@
               <div class="card-top">
                 <div class="app-icon-box green">🍲</div>
                 <div class="status-badges">
-                  <span class="badge badge-green">✓ Gratuit · Sans mot de passe</span>
+                  <span class="badge badge-green">Gratuit · Sans mot de passe</span>
                 </div>
               </div>
               <h3 class="app-title">Mon Carnet de Recettes</h3>
-              <div class="app-subtitle">Gestion locale autonome de vos recettes de cuisine</div>
+              <div class="app-subtitle">Gestion locale autonome de vos recettes</div>
               <p class="app-description">
-                Application web autonome stockée localement (<em>localStorage</em>) sans abonnement ni compte, adaptation automatique des quantités selon le nombre de parts, filtres par catégorie, import/export JSON, et import assisté par IA depuis un texte, une photo ou un lien.
+                Recettes stockées en local (<em>localStorage</em>), adaptation automatique des parts, import/export JSON, et import assisté par IA depuis un texte, une photo ou un lien.
               </p>
               <ul class="app-features">
-                <li>Stockage 100 % local, sans création de compte</li>
-                <li>Adaptation automatique des portions et ingrédients</li>
-                <li>Import rapide assisté par IA (texte, photo ou URL)</li>
+                <li>100 % local, sans création de compte ni mot de passe</li>
+                <li>Adaptation automatique des portions et quantités</li>
+                <li>Import assisté par IA (texte, photo ou lien)</li>
               </ul>
             </div>
 
@@ -1387,10 +1292,9 @@
                 <span class="price-label">Accès</span>
                 <span class="price-value green">Gratuit</span>
               </div>
-              <p class="price-note">Utilisation libre dans votre navigateur, sans mot de passe ni abonnement.</p>
+              <p class="price-note">Utilisation libre dans votre navigateur, sans abonnement.</p>
               <div class="card-actions">
-                <a href="#" class="btn-green">Ouvrir l'application</a>
-                <a href="#contact" class="btn-outline" onclick="preselectionnerObjet('Question — Mon Carnet de Recettes')">Me contacter</a>
+                <button type="button" class="btn-outline" onclick="preselectionnerObjet('info', 'Mon Carnet de Recettes')">Me contacter / info</button>
               </div>
             </div>
           </article>
@@ -1401,30 +1305,30 @@
               <div class="card-top">
                 <div class="app-icon-box royal">🎛️</div>
                 <div class="status-badges">
-                  <a href="#contact" class="badge badge-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Régie Multiposte Pro')">Demander un code d'essai par message →</a>
+                  <span class="badge badge-blue">Sur devis / Code d'essai</span>
                 </div>
               </div>
               <h3 class="app-title">Régie Multiposte Pro</h3>
               <div class="app-subtitle">Conduite de spectacle, son &amp; équipes synchronisées</div>
               <p class="app-description">
-                Conduite de spectacle et d'événements par tableaux et étapes, banque audio embarquée, gestion de l'équipe et des postes, mode jour/nuit, export/import de fichiers <code>.spectacle</code>, et connexion instantanée des smartphones par QR code / IP locale.
+                Conduite de spectacle par tableaux et étapes, banque audio embarquée, gestion d'équipe, thèmes jour/nuit, export/import <code>.spectacle</code> et connexion smartphone via QR code / IP.
               </p>
               <ul class="app-features">
-                <li>Tableaux, étapes, minutages et banque audio intégrée</li>
-                <li>Connexion smartphone instantanée via QR code local</li>
-                <li>Sauvegarde portable au format .spectacle</li>
+                <li>Tableaux, étapes et banque audio intégrée</li>
+                <li>Connexion smartphone instantanée via QR code / IP</li>
+                <li>Export et import portable au format .spectacle</li>
               </ul>
             </div>
 
             <div class="app-footer">
               <div class="price-row">
                 <span class="price-label">Accès</span>
-                <span class="price-value" style="color: var(--royal);">Sur essai</span>
+                <span class="price-value royal">Sur devis</span>
               </div>
-              <p class="price-note">Testez l'application pendant une durée limitée grâce à un code d'essai temporaire.</p>
+              <p class="price-note">Code d'essai temporaire disponible sur simple demande par message.</p>
               <div class="card-actions">
-                <a href="#" class="btn-outline">Voir l'application</a>
-                <a href="#contact" class="btn-royal" onclick="preselectionnerObjet('Demande de code d\'essai pour une application', 'Régie Multiposte Pro')">Demander un code d'essai par message</a>
+                <button type="button" class="btn-royal" onclick="preselectionnerObjet('essai', 'Régie Multiposte Pro')">Demander un code d'essai par message</button>
+                <button type="button" class="btn-outline" onclick="preselectionnerObjet('devis', 'Régie Multiposte Pro')">Demander un devis</button>
               </div>
             </div>
           </article>
@@ -1432,130 +1336,96 @@
       </div>
     </section>
 
-    <!-- SECTION #sites-vitrines -->
+    <!-- 5. SECTION #sites-vitrines -->
     <section id="sites-vitrines">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Présence en ligne simple</span>
-          <h2>Création de sites vitrines minimalistes</h2>
+          <h2>Création de votre site vitrine minimaliste</h2>
           <div class="section-divider"></div>
-          <p>Une solution sobre, rapide et efficace pour présenter votre activité sur le web, sans abonnement d'hébergement mensuel inutile.</p>
+          <p>Une présence en ligne claire, sobre et rapide, sans abonnement d'hébergement mensuel inutile.</p>
         </div>
 
         <div class="showcase-wrap">
           <div class="showcase-card">
             <div>
-              <span class="badge badge-blue" style="margin-bottom: 12px;">Sans hébergement payant</span>
-              <h3 style="font-size: 1.55rem; font-weight: 800; color: var(--text-main); margin-bottom: 10px;">Site vitrine minimaliste clé en main</h3>
+              <span class="badge badge-green" style="margin-bottom: 12px;">Sans hébergement payant</span>
+              <h3 style="font-size: 1.55rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 10px;">Site vitrine minimaliste clé en main</h3>
               <p style="font-size: 0.96rem; color: var(--text-muted); line-height: 1.65;">
-                L'essentiel clair et lisible pour présenter votre activité : vos prestations, vos coordonnées, l'accès direct à votre prise de rendez-vous et une base SEO locale soignée. Sans usine à gaz ni hébergement payant : le seul frais supplémentaire reste la location de votre nom de domaine.
+                L'essentiel clair et lisible pour présenter votre activité : vos offres, vos coordonnées, votre prise de rendez-vous et une base SEO locale propre. Aucun hébergement payant : seul le nom de domaine reste à la charge du client.
               </p>
               <ul class="showcase-highlights">
                 <li>100 % adapté mobile &amp; ordinateur</li>
-                <li>Formulaire de contact &amp; lien Maps</li>
-                <li>Référencement local (SEO) intégré</li>
-                <li>Zéro frais d'hébergement mensuel</li>
+                <li>Formulaire de contact intégré</li>
+                <li>Base de référencement local (SEO)</li>
+                <li>Nom de domaine seul à votre charge</li>
               </ul>
             </div>
 
             <div class="showcase-price-panel">
-              <span style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary);">Forfait création</span>
+              <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary);">Forfait création</span>
               <div class="showcase-price-big">250 €*</div>
               <p class="price-note" style="margin-bottom: 6px;">
-                * TVA non applicable, art. 293 B du CGI. Réduction possible avec un code promo.
+                * Auto-entrepreneur en franchise en base de TVA — <em>TVA non applicable, art. 293 B du CGI</em>.
               </p>
-              <a href="#contact" class="btn-cta" style="width: 100%;" onclick="preselectionnerObjet('Création de site vitrine minimaliste (250 €)')">Demander un devis / contact</a>
+              <button type="button" class="btn-cta" style="width: 100%;" onclick="preselectionnerObjet('vitrine', 'Site vitrine minimaliste')">Demander un devis site vitrine</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION #a-propos -->
+    <!-- 6. SECTION #a-propos -->
     <section id="a-propos" class="bg-alt">
       <div class="container about-grid">
         <div class="about-text">
-          <span class="section-eyebrow blue">Qui suis-je ?</span>
-          <h2>La rigueur technique au service d'un numérique humain et accessible</h2>
+          <span class="section-eyebrow">À propos</span>
+          <h2>Un parcours pragmatique et technique au service de l'utile</h2>
           <p>
-            Je suis <strong>Jean-Jacques GRUNDIG</strong>, fondateur de <strong>GRD Solutions Numériques</strong>. Issu d'un parcours technique et industriel, j'accorde une importance particulière au pragmatisme, à la clarté et au bon sens.
+            Je suis <strong>Jean-Jacques GRUNDIG</strong>, créateur de <strong>GRD Solutions Numériques</strong>. Issu d'un parcours technique et industriel, j'aborde le numérique avec méthode, bon sens et clarté.
           </p>
           <p>
-            Mon objectif est de proposer des solutions web légères, sans jargon et faciles à prendre en main — qu'elles soient gratuites à l'usage ou proposées à un tarif accessible, loin des abonnements lourds et des interfaces complexes.
+            Ma priorité : concevoir des outils légers, autonomes et compréhensibles dès la première minute, sans abonnements superflus ni usines à gaz.
           </p>
           <ul class="about-points">
-            <li>Parcours technique et industriel : méthode, fiabilité et zéro jargon</li>
-            <li>Solutions légères, rapides et lisibles sur smartphone</li>
-            <li>Interlocuteur unique basé à Saint-Gervais-sur-Roubion (Drôme)</li>
-            <li>Statut auto-entrepreneur transparent (franchise en base de TVA)</li>
+            <li>Approche pragmatique, directe et sans jargon</li>
+            <li>Outils légers, rapides et autonomes</li>
+            <li>Sans abonnements superflus</li>
+            <li>Interlocuteur unique à Saint-Gervais-sur-Roubion (Drôme)</li>
           </ul>
         </div>
 
         <div class="about-card-stats">
           <div class="stat-item">
-            <div class="stat-title">Simple &amp; concret</div>
-            <div class="stat-desc">Des écrans épurés pensés pour aller droit à l'essentiel dès la première utilisation.</div>
+            <div class="stat-title">Simple &amp; lisible</div>
+            <div class="stat-desc">Des interfaces épurées conçues pour aller droit à l'essentiel sur ordinateur comme sur mobile.</div>
           </div>
           <div class="stat-item green">
-            <div class="stat-title">Léger &amp; autonome</div>
-            <div class="stat-desc">Applications web rapides et sites vitrines statiques déployés sans hébergement payant.</div>
+            <div class="stat-title">Autonome &amp; léger</div>
+            <div class="stat-desc">Applications autonomes et sites vitrines statiques sans hébergement payant.</div>
           </div>
           <div class="stat-item royal">
-            <div class="stat-title">Accompagnement direct</div>
-            <div class="stat-desc">Vous échangez directement avec le concepteur pour toute question ou demande de code d'essai.</div>
+            <div class="stat-title">Échange direct</div>
+            <div class="stat-desc">Un contact humain pour vos questions, devis ou demandes de code d'essai.</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION #faq -->
-    <section id="faq">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow blue">Questions fréquentes</span>
-          <h2>Tout ce qu'il faut savoir</h2>
-          <div class="section-divider"></div>
-          <p>Des réponses claires sur l'accès aux applications, les codes d'essai et la création de sites vitrines.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item">
-            <summary>Comment fonctionnent les applications gratuites sans mot de passe ?</summary>
-            <p>Il suffit de cliquer sur « Ouvrir l'application » pour l'utiliser immédiatement dans votre navigateur, sans créer de compte ni saisir de mot de passe. Sur les outils comme <em>Mon Carnet de Recettes</em>, vos données sont enregistrées directement sur votre appareil (stockage local) et vous pouvez les exporter en fichier JSON à tout moment.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Comment obtenir un code d'essai temporaire pour tester une application ?</summary>
-            <p>Envoyez-moi simplement une demande via le formulaire de contact ci-dessous, par SMS ou sur WhatsApp en précisant l'application souhaitée. Je vous transmettrai un code d'essai temporaire vous permettant de tester l'outil en conditions réelles avant de décider.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Y a-t-il des frais d'hébergement pour un site vitrine ?</summary>
-            <p>Non. Les sites vitrines minimalistes que je crée sont des sites statiques très légers hébergés sur des infrastructures modernes disposant d'offres gratuites fiables (comme Vercel). En plus de la prestation de création (250 €*), votre seul frais récurrent reste la location annuelle de votre nom de domaine.</p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Comment fonctionne la facturation (franchise en base de TVA) ?</summary>
-            <p>En tant qu'auto-entrepreneur en franchise en base de TVA, les prix affichés sont nets à payer. Chaque facture porte la mention légale : <em>« TVA non applicable, art. 293 B du CGI »</em>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION #contact -->
-    <section id="contact" class="bg-alt">
+    <!-- 7. SECTION #contact -->
+    <section id="contact">
       <div class="container">
         <div class="section-header" style="margin-bottom: 36px;">
-          <span class="section-eyebrow">Échanger ou tester</span>
+          <span class="section-eyebrow">Contact</span>
           <h2>Prendre contact</h2>
           <div class="section-divider"></div>
-          <p>Une question sur une application, besoin d'un code d'essai temporaire ou d'un site vitrine ? Écrivez-moi directement.</p>
+          <p>Une question, une demande de devis ou un code d'essai ? Adressez-moi un message directement via ce formulaire.</p>
         </div>
 
         <div class="contact-card-wrapper">
           <!-- Formulaire compatible Netlify -->
           <div>
-            <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--text-main); margin-bottom: 8px;">M'adresser un message</h3>
+            <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 8px;">M'adresser un message</h3>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Réponse rapide par e-mail, téléphone ou SMS.</p>
 
             <form name="contact-grd" method="POST" data-netlify="true" action="mailto:grdjack@yahoo.fr" style="display: flex; flex-direction: column; gap: 14px;">
@@ -1573,29 +1443,26 @@
               </div>
 
               <div>
-                <label class="form-label" for="contact-subject">Objet de votre demande</label>
+                <label class="form-label" for="contact-subject">Objet</label>
                 <select class="form-control" id="contact-subject" name="subject">
+                  <option value="Demande générale de renseignement">Demande générale de renseignement</option>
                   <option value="Demande de code d'essai pour une application">Demande de code d'essai pour une application</option>
-                  <option value="Demande de code d'essai — Concours">Demande de code d'essai — Concours</option>
-                  <option value="Demande de code d'essai — Bons Cadeaux">Demande de code d'essai — Bons Cadeaux</option>
-                  <option value="Demande de code d'essai — Bilan Énergétique">Demande de code d'essai — Bilan Énergétique</option>
-                  <option value="Demande de code d'essai — Régie Multiposte Pro">Demande de code d'essai — Régie Multiposte Pro</option>
-                  <option value="Question — Mon Carnet de Recettes">Question — Mon Carnet de Recettes</option>
-                  <option value="Création de site vitrine minimaliste (250 €)">Création de site vitrine minimaliste (250 €)</option>
-                  <option value="Autre demande">Autre demande / renseignement</option>
+                  <option value="Demande de devis">Demande de devis</option>
+                  <option value="Création de site vitrine">Création de site vitrine</option>
+                  <option value="Information sur une application">Information sur une application</option>
                 </select>
               </div>
 
               <div>
-                <label class="form-label" for="contact-body">Votre message</label>
-                <textarea class="form-control" id="contact-body" name="body" rows="4" required placeholder="Précisez votre besoin ou l'application qui vous intéresse..." style="resize: vertical;"></textarea>
+                <label class="form-label" for="contact-body">Message</label>
+                <textarea class="form-control" id="contact-body" name="body" rows="5" required placeholder="Écrivez votre message ici..." style="resize: vertical;"></textarea>
               </div>
 
               <button type="submit" class="btn-cta" style="align-self: flex-start; padding: 12px 26px;">Envoyer ma demande</button>
             </form>
           </div>
 
-          <!-- Coordonnées & Carte -->
+          <!-- Coordonnées complètes & Carte -->
           <div style="display: flex; flex-direction: column; justify-content: space-between;">
             <ul class="contact-details-list">
               <li>
@@ -1619,7 +1486,7 @@
               <li>
                 <span>💬</span>
                 <div>
-                  <a href="https://wa.me/33686907768?text=Bonjour%2C%20je%20souhaite%20des%20informations%20concernant%20GRD%20Solutions%20Num%C3%A9riques." target="_blank" rel="noopener" style="color: #16a34a;">
+                  <a href="https://wa.me/33686907768?text=Bonjour%2C%20je%20souhaite%20des%20informations%20concernant%20GRD%20Solutions%20Num%C3%A9riques." target="_blank" rel="noopener" style="color: var(--green);">
                     Échanger directement sur WhatsApp →
                   </a>
                 </div>
@@ -1648,10 +1515,9 @@
     </section>
   </main>
 
-  <!-- FOOTER SOMBRE -->
+  <!-- 8. FOOTER -->
   <footer>
     <div class="container footer-inner">
-      <!-- Cartouche clair arrondi pour préserver les couleurs originales du logo -->
       <div class="footer-logo-badge">
         <img src="./Logo GRD Solutions Numeriques.jpg" alt="GRD Solutions Numériques">
       </div>
@@ -1682,7 +1548,7 @@
   <!-- MODALE MENTIONS LÉGALES & RGPD -->
   <dialog id="legal-modal">
     <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 14px; margin-bottom: 18px;">
-      <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--primary);">Mentions Légales &amp; RGPD</h3>
+      <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--primary-dark);">Mentions Légales &amp; RGPD</h3>
       <button type="button" onclick="document.getElementById('legal-modal').close()" style="background: none; border: none; font-size: 1.6rem; cursor: pointer; color: var(--text-muted);" aria-label="Fermer">&times;</button>
     </div>
 
@@ -1690,7 +1556,7 @@
       <div>
         <h4 style="color: var(--primary); font-size: 1rem; margin-bottom: 4px;">1. Éditeur du site</h4>
         <p>
-          <strong>GRD Solutions Numériques</strong><br>
+          <strong>GRD Solutions Numériques / GRD Distribution</strong><br>
           Responsable de publication : Jean-Jacques GRUNDIG (Auto-entrepreneur)<br>
           Adresse : 1 impasse des Oliviers, 26160 Saint-Gervais-sur-Roubion, France<br>
           Téléphone : 06 86 90 77 68 — E-mail : grdjack@yahoo.fr
@@ -1712,7 +1578,7 @@
       <div>
         <h4 style="color: var(--primary); font-size: 1rem; margin-bottom: 4px;">4. Propriété intellectuelle</h4>
         <p>
-          L'ensemble des textes, logos, visuels et applications présentés sur ce site sont la propriété de Jean-Jacques GRUNDIG / GRD Solutions Numériques, sauf mention contraire.
+          L'ensemble des textes, logos, visuels et applications présentés sur ce site sont la propriété de Jean-Jacques GRUNDIG / GRD Solutions Numériques (GRD Distribution), sauf mention contraire.
         </p>
       </div>
     </div>
@@ -1741,22 +1607,64 @@
       }
     })();
 
-    // Pré-sélection de l'objet dans le formulaire de contact et pré-remplissage optionnel du message
-    function preselectionnerObjet(objetDemande, nomApplication) {
+    // Pré-remplit l'objet et le message selon le type de demande puis scrolle vers #contact
+    function preselectionnerObjet(type, nomOffre) {
+      const listeObjet = document.getElementById('contact-subject');
+      const zoneMessage = document.getElementById('contact-body');
+      const sectionContact = document.getElementById('contact');
+      const champNom = document.getElementById('contact-name');
+
+      const correspondances = {
+        essai: {
+          objet: "Demande de code d'essai pour une application",
+          message: "Bonjour, je souhaite recevoir un code d'essai temporaire pour tester l'application « " + nomOffre + " »."
+        },
+        devis: {
+          objet: 'Demande de devis',
+          message: "Bonjour, je souhaite obtenir un devis concernant « " + nomOffre + " »."
+        },
+        vitrine: {
+          objet: 'Création de site vitrine',
+          message: "Bonjour, je souhaite obtenir un devis et plus d'informations pour la création d'un « " + nomOffre + " »."
+        },
+        info: {
+          objet: 'Information sur une application',
+          message: "Bonjour, je souhaite avoir plus d'informations concernant « " + nomOffre + " »."
+        }
+      };
+
+      const configuration = correspondances[type];
+
+      if (configuration && listeObjet) {
+        listeObjet.value = configuration.objet;
+      }
+
+      if (configuration && zoneMessage) {
+        zoneMessage.value = configuration.message;
+      }
+
+      if (sectionContact) {
+        sectionContact.scrollIntoView({ behavior: 'smooth' });
+      }
+
+      if (champNom) {
+        setTimeout(function () {
+          champNom.focus({ preventScroll: true });
+        }, 450);
+      }
+    }
+
+    // Remet le formulaire à vierge (utilisé par les liens génériques « Contact »)
+    function reinitialiserFormulaire() {
       const listeObjet = document.getElementById('contact-subject');
       const zoneMessage = document.getElementById('contact-body');
 
       if (listeObjet) {
-        for (let i = 0; i < listeObjet.options.length; i++) {
-          if (listeObjet.options[i].value === objetDemande) {
-            listeObjet.selectedIndex = i;
-            break;
-          }
-        }
+        listeObjet.value = 'Demande générale de renseignement';
       }
 
-      if (zoneMessage && nomApplication) {
-        zoneMessage.value = 'Bonjour, je souhaite recevoir un code d\'essai temporaire pour tester l\'application « ' + nomApplication + ' ».';
+      if (zoneMessage) {
+        zoneMessage.value = '';
       }
     }
   </script>
